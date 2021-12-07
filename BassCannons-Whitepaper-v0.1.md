@@ -1,4 +1,3 @@
-BassCannons Whitepaper v0.1
 Created by the BassCannons Team
 
 # Introduction
